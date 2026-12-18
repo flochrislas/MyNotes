@@ -1,0 +1,9 @@
+# Keep the vault private by default.
+/*
+!/.gitignore
+!/Knowledge/
+
+# Publish only Markdown notes; keep all attachments local.
+/Knowledge/**
+!/Knowledge/**/
+!/Knowledge/**/*.md

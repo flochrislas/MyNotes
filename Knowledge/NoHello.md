@@ -1,0 +1,3 @@
+Sam and I hate when someone just say hello in the chat and then nothing, at least for a while...
+There is a nice website : [no hello](https://nohello.net/en/)
+En français: [no hello](https://nohello.net/fr/)

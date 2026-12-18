@@ -1,0 +1,4 @@
+Put 3 dudes each in one room. Light is off and it is empty, each dude have a ball.
+Dudes throw the ball, after a while the light switch on.
+Pseudo science dude will feel powerful and special because of his action turning on the light. It tries to get that feeling again, get it stronger, throw the ball again and again. Light turn off and on at times, and dude think he gets it, he connects to that power and come up with very specific ways of throwing the balls.
+Science dude observe and tries to understand what he sees. He noticed a switch, he realize he doesn't need to throw no balls or connect his feelings to shit, he stays humbled in front of the lystery of the switch, little by little he remove the cover, removes some parts, see behind the switch discover electricity and that it needs a closed circuit and that energy is making the bulb bright etc...
